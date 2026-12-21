@@ -1,1 +1,1 @@
-# -yu-skills
+# yu-skills
